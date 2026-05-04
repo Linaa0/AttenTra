@@ -1,0 +1,28 @@
+{
+    "name": "attentra-ai-logic",
+    "version": "1.0.0",
+    "description": "AI/Logic system for Attentra - Distraction detection, focus prediction, and Focus DNA generation",
+    "main": "src/index.js",
+    "scripts": {
+        "test": "node tests/distractionDetector.test.js && node tests/focusPredictor.test.js && node tests/focusDNA.test.js",
+        "test:detection": "node tests/distractionDetector.test.js",
+        "test:prediction": "node tests/focusPredictor.test.js",
+        "test:dna": "node tests/focusDNA.test.js"
+    },
+    "keywords": [
+        "ai",
+        "focus",
+        "distraction-detection",
+        "behavior-analysis",
+        "mobile"
+    ],
+    "author": "Attentra Team",
+    "license": "MIT",
+    "dependencies": {
+        "mongoose": "^7.0.0"
+    },
+    "devDependencies": {},
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}

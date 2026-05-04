@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attentra</string>
+    <string name="accessibility_service_description">
+        Attentra monitors your app usage, scrolling, and tapping patterns to detect distraction in real-time and help you stay focused. 
+        This service does not collect personal data and all analysis happens on your device.
+    </string>
+</resources>
